@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator FPB</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: sans-serif;
+            background: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            padding: 2rem 1rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            width: 100%;
+            max-width: 460px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .sub {
+            font-size: 13px;
+            color: #888;
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            font-size: 13px;
+            color: #555;
+            margin-bottom: 6px;
+        }
+
+        input[type=number] {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 15px;
+            margin-bottom: 1rem;
+        }
+
+        input[type=number]:focus {
+            outline: none;
+            border-color: #888;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #222;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #444;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>Kalkulator FPB</h1>
+        <p class="sub">Algoritma Euclidean</p>
+
+        <form method="POST" action="proses.php">
+            <label>Angka 1 (Nilai A)</label>
+            <input type="number" name="nilai_a" min="1" placeholder="contoh: 48" required>
+
+            <label>Angka 2 (Nilai B)</label>
+            <input type="number" name="nilai_b" min="1" placeholder="contoh: 18" required>
+
+            <button type="submit">Hitung FPB</button>
+        </form>
+    </div>
+</body>
+
+</html>
